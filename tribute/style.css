@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8e1; 
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  
+  nav {
+    background-color: #13cb59; 
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    color: #ffeb3b; 
+    text-decoration: underline;
+  }
+  
+  
+  .hero {
+    background-color: #9fc7a4; 
+    color: #4e342e; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .hero h1 {
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin: 0;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: #5d4037; 
+  }
+  
+  
+  .hero a {
+    color: rgb(199, 93, 5);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  
+   .hero a:hover {
+    
+    text-decoration: underline;
+  }
+  
+  
+  section {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+    padding: 50px 20px;
+    background-color: #ffe0b2; 
+    color: #3e2723; 
+  }
+  
+  section h2 {
+    grid-column: span 2; 
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #150d09; 
+  }
+  
+  section p {
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: justify;
+  }
+  
+  
+  footer {
+    background-color: #1ceb49; 
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+    margin-top: auto; 
+  }
+  
+  footer p {
+    margin: 0;
+    font-size: 0.9rem;
+  }
+  
+  section p:hover {
+    color: #0c0907; 
+    transition: color 0.3s ease-in-out;
+  }
+  @media (max-width: 768px) {
+    .content {
+      flex-direction: column; 
+    }
+  }
+  
